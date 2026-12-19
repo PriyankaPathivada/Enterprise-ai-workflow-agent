@@ -5,8 +5,22 @@ import streamlit as st
 
 from dotenv import load_dotenv
 
-from app.services.auth_service import login_user
 
+import os
+import sys
+from pathlib import Path
+
+import requests
+import streamlit as st
+from dotenv import load_dotenv
+
+
+# Add project root to Python import path
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
+from app.services.auth_service import login_user
 
 load_dotenv()
 def get_config(key, default=None):
