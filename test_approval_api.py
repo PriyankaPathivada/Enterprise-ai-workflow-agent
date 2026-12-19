@@ -5,7 +5,7 @@ import requests
 from app.services.auth_service import login_user
 
 
-API_URL = "http://127.0.0.1:8000/approval/decision"
+API_URL = "https://enterprise-ai-workflow-agent.onrender.com/approval/decision"
 
 
 def main():
