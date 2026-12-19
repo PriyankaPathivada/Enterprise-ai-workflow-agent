@@ -9,6 +9,14 @@ from app.services.auth_service import login_user
 
 
 load_dotenv()
+def get_config(key, default=None):
+    try:
+        if key in st.secrets:
+            return st.secrets[key]
+    except FileNotFoundError:
+        pass
+
+    return os.getenv(key, default)
 
 API_BASE_URL = os.getenv(
     "API_BASE_URL",
