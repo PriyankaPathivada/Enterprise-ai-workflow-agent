@@ -28,6 +28,24 @@ human decisions.
 - Protected FastAPI approval endpoint
 - Streamlit employee and approval dashboards
 
+## Live Demo
+
+**Application:** YOUR_STREAMLIT_URL
+
+**Source Code:** https://github.com/PriyankaPathivada/Enterprise-ai-workflow-agent
+
+### Demo Instructions
+
+1. Open the Streamlit application.
+2. Sign in using an authorized demonstration account.
+3. View assigned pending IT asset requests.
+4. Review the requested assets, quantity, and estimated cost.
+5. Approve or reject a synthetic request.
+6. Verify that the decision is recorded in the audit history.
+
+Note: The approval dashboard requires authentication.
+Public visitors cannot approve requests without authorization.
+
 ## Technology Stack
 
 | Component | Technology |
